@@ -1,0 +1,2 @@
+{"id":"overload","logits":[[4,3,0],[4,0,1],[4,0,1],[4,2,0]],"k":1,"factor":1,"policies":["fifo","priority","fallback","deferred","optimal"]}
+{"id":"outage","logits":[[2,1,0],[3,0,1],[4,2,1]],"k":2,"capacities":[0,3,2],"policies":["priority","fallback","optimal"]}

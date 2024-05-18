@@ -1,0 +1,18 @@
+{
+  "seed": 341,
+  "replicas": 8,
+  "experts": 6,
+  "dimensions": 12,
+  "train_tokens": 360,
+  "tokens": 48,
+  "k": 2,
+  "candidates": 4,
+  "noise": 0.12,
+  "steps": 60,
+  "train_skew": 0.36,
+  "skews": [0.0, 0.55],
+  "balances": [0.0, 0.25],
+  "factors": [0.75, 1.0, 1.25],
+  "policies": ["fifo", "priority", "fallback", "deferred", "optimal"],
+  "draws": 2000
+}

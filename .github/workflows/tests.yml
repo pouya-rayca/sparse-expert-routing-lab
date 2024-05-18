@@ -1,0 +1,27 @@
+name: Routing checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+          cache: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install '.[test]'
+      - run: go vet ./...
+      - run: go test -cover ./...
+      - run: go build -o bin/routebench ./cmd/routebench
+      - run: bin/routebench < examples/requests.jsonl
+      - run: python -m pytest -q
+      - run: python -m experiments.oracle
+      - run: routing-study
