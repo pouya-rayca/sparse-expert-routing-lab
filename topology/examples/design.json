@@ -1,0 +1,13 @@
+{
+  "seed": 781,
+  "fabric": {
+    "racks": [0, 0, 1, 1],
+    "slots": 2,
+    "inter_rack_cost": 4,
+    "token_bytes": 8192
+  },
+  "replicas": 8,
+  "tokens": 24,
+  "k": 2,
+  "prices": [0, 0.02, 0.08]
+}

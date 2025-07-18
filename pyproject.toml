@@ -16,7 +16,10 @@ test = ["pytest>=8"]
 routing-study = "experiments.study:main"
 
 [tool.setuptools]
-packages = ["experiments"]
+packages = ["experiments", "topology"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "topology/tests"]
+
+[tool.setuptools.package-data]
+topology = ["examples/*.json"]
