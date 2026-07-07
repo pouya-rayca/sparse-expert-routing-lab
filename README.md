@@ -4,6 +4,16 @@ A token asks for two experts. Its first choice is full, its second choice has on
 
 This research lab trains a small linear gate on synthetic populations, dispatches identical batches through five Go assignment policies and compares capacity loss, target coverage and sensitivity to logit noise. An independent SciPy optimization checks the offline flow solution.
 
+**[Study guide · How much slot loss is unavoidable?](RESEARCH.md)**
+
+At a capacity factor of 0.75, even a perfect allocation must drop 25% of requests for expert slots. At 1.25, the FIFO router still loses 16.5% despite excess total capacity in the shifted experiment.
+
+## Does expert placement survive a change in request origins?
+
+Across [288 simulated dispatches](topology/examples/summary.md), changing ingress hosts exposed a tradeoff between local traffic and gate quality. An exhaustive placement search and a capacity-constrained assignment solver separate the two effects. Traffic is measured in payload bytes.
+
+[Topology-aware expert placement](topology/README.md) · [Study implementation](topology/)
+
 ```mermaid
 flowchart LR
     A["Synthetic populations"] --> B["Train a gate with NumPy"]
@@ -69,7 +79,7 @@ The Go suite compares the flow oracle to exhaustive edge enumeration in 120 smal
 
 ## Scope
 
-All inputs and reported results are synthetic. The gate learns a known preferred expert from noisy features. This design omits expert execution, communication latency, token mixing and language-model loss. It measures routing behavior under explicit constraints. It cannot predict end-to-end performance on a trained transformer. Code and documentation were created with AI assistance.
+All inputs and reported results are synthetic. The gate learns a known preferred expert from noisy features. This design omits expert execution, communication latency, token mixing and language-model loss. It measures routing behavior under explicit constraints. It cannot predict end-to-end performance on a trained transformer.
 
 ## Provenance
 
