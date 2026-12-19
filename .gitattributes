@@ -1,0 +1,3 @@
+# Keep source files portable and let Linguist infer each language.
+*.go text eol=lf
+*.py text eol=lf
