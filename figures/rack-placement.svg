@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" aria-labelledby="title description">
+<title id="title">Moving request origins reverses the traffic advantage</title>
+<desc id="description">Cross-rack traffic falls from 350 to 226 KiB under matched origins and rises from 376 to 478 KiB after a rack shift.</desc>
+<rect width="960" height="370" rx="16" fill="#111f25"/>
+<text x="34" y="46" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">Moving request origins reverses the traffic advantage</text>
+<text x="233" y="88" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">MATCHED ORIGINS</text>
+<text x="697" y="88" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">OPPOSITE RACK</text>
+<line x1="233" y1="188" x2="697" y2="173.96" stroke="#a0baff" stroke-width="4"/>
+<circle cx="233" cy="188" r="8" fill="#a0baff"/>
+<circle cx="697" cy="173.96" r="8" fill="#a0baff"/>
+<text x="209" y="194" fill="#a0baff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end">350 KiB</text>
+<text x="721" y="179.96" fill="#a0baff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">376 KiB</text>
+<text x="209" y="215" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="end">Striped</text>
+<text x="721" y="200.96" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="start">Striped</text>
+<line x1="233" y1="254.96" x2="697" y2="118.88" stroke="#55deca" stroke-width="4"/>
+<circle cx="233" cy="254.96" r="8" fill="#55deca"/>
+<circle cx="697" cy="118.88" r="8" fill="#55deca"/>
+<text x="209" y="260.96" fill="#55deca" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="end">226 KiB</text>
+<text x="721" y="124.88" fill="#55deca" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">478 KiB</text>
+<text x="209" y="281.96" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="end">Coalesced</text>
+<text x="721" y="145.88" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="start">Coalesced</text>
+<text x="462" y="298" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">Mean retained mass   0.908   ·   all four conditions</text>
+<line x1="34" y1="316" x2="926" y2="316" stroke="#35455c" stroke-width="1"/>
+<text x="34" y="349" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="start">Eight trained gates   /   24 tokens per dispatch   /   offline assignment with zero transfer price</text>
+</svg>
